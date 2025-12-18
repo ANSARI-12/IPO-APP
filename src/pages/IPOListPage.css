@@ -1,0 +1,42 @@
+.ipo-table-container {
+  background: white;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+  overflow-x: auto;
+}
+
+.ipo-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.ipo-table th, .ipo-table td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+.ipo-table th {
+  background-color: #f9f9f9;
+  font-weight: 600;
+}
+
+.company-link {
+  text-decoration: none;
+  color: inherit;
+}
+
+.company-name {
+  display: flex;
+  align-items: center;
+}
+
+.company-name img {
+  margin-right: 10px;
+}
+
+.issue-date, .lot-size {
+  font-size: 0.8em;
+  color: #666;
+}
